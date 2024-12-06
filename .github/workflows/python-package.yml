@@ -1,0 +1,15 @@
+name: 전송봇
+
+on:
+  schedule:
+    - cron:  '0 8 * * 5'
+
+jobs:
+  message:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Discord Webhook Action
+      uses: tsickert/discord-webhook@v6.0.0
+      with:
+        webhook-url: ${{ secrets.https://discord.com/api/webhooks/1314564675232333886/tHRc-V4RxOBOgTgASQ62DtrrG3qf9WXLWhaBmJhU4ozPCjQkV8KgKVL1dmrQEnMsqaPh }}
+        content: "!fr"
